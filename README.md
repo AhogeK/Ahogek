@@ -4,4 +4,4 @@
 
 E-Mail: ahogek@gmail.com
 
-X: [@AhogeKnight](https://twitter.com/AhogeKnight)
+X(Twitter): [@AhogeKnight](https://twitter.com/AhogeKnight)
